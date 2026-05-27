@@ -1,0 +1,43 @@
+{
+  "id": "study-pal",
+  "group": "Productivity",
+  "name": "StudyPal",
+  "description": "Student productivity module for tracking assignments, logging study sessions, and getting AI-powered study advice",
+  "version": "1.0.0",
+  "author": "ARI",
+  "icon": "GraduationCap",
+  "enabled": false,
+  "fullscreen": false,
+  "menuPriority": 50,
+  "permissions": {
+    "database": true,
+    "api": true,
+    "dashboard": false
+  },
+  "routes": [
+    {
+      "path": "/study-pal",
+      "label": "StudyPal",
+      "icon": "GraduationCap",
+      "sidebarPosition": "main"
+    }
+  ],
+  "dependencies": {
+    "modules": [],
+    "coreFeatures": []
+  },
+  "database": {
+    "tables": [
+      "study_pal_assignments",
+      "study_pal_study_sessions",
+      "study_pal_chat_messages"
+    ]
+  },
+  "npmDependencies": {},
+  "topBarIcon": {
+    "component": "./components/top-bar-icon.tsx"
+  },
+  "submenu": {
+    "component": "./components/sidebar-submenu.tsx"
+  }
+}
